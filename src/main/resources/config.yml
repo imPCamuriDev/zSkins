@@ -1,0 +1,15 @@
+
+mysql:
+  host: 'localhost'
+  port: 3306
+  database: 'zskins'
+  username: 'root'
+  password: 'senha'
+
+messages:
+  skin-updated: '&aSua skin foi atualizada com sucesso!'
+  skin-changed: '&aSkin de {player} alterada para {target}!'
+  player-not-found: '&cJogador não encontrado! Nenhuma API conseguiu localizar a skin.'
+  no-permission: '&cVocê não tem permissão para usar este comando!'
+  usage: '&cUso: /skin <jogador> ou /skin atualizar ou /skin url <url>'
+  error: '&cErro ao processar skin. Tente novamente.'

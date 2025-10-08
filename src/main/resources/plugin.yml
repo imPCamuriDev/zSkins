@@ -1,0 +1,19 @@
+name: zSkins
+version: '${project.version}'
+main: br.kon.impepodev.zskins.ZSkins
+author: imPCamuriDev
+api-version: 1.8
+
+commands:
+  skin:
+    description: Gerenciar skins dos jogadores
+    usage: /<command> <jogador|atualizar>
+    aliases: [skn]
+
+permissions:
+  skinplugin.use:
+    description: Permite usar o comando /skin atualizar
+    default: true
+  skinplugin.admin:
+    description: Permite usar o comando /skin <jogador>
+    default: op
